@@ -17,8 +17,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.11",
-    "concurrently": "^10.0.7",
-    "knip": "^6.49.0",
+    "concurrently": "^10.1.0",
+    "knip": "^6.51.1",
     "typescript": "^7.0.2"
   }
 }
