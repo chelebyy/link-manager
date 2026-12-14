@@ -16,9 +16,9 @@
     "knip": "knip --workspace backend && npm --prefix frontend run knip"
   },
   "devDependencies": {
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "concurrently": "^10.1.0",
-    "knip": "^6.51.1",
+    "knip": "^6.55.0",
     "typescript": "^7.0.2"
   }
 }
